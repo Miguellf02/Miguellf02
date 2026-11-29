@@ -2,10 +2,16 @@
 
 **AI Engineer · I put AI agents into production for finance · Madrid**
 
-BSc Computer Engineering (UPM). Background in enterprise finance systems: consolidation, planning and the data behind them.
+**Experience**
 
-**What I build now:** agents for finance workflows where every number is computed in code, every claim links to its
-source, and the system says what it could not check.
+- **Now:** building AI agents for finance.
+- **Deloitte:** AI agents and MCP servers for enterprise finance applications.
+- **Accenture:** MLOps on a data and AI platform for a bank.
+
+BSc Computer Engineering (UPM).
+
+**How I build:** every number is computed in code, every claim links to its source, and the system says what it could
+not check.
 
 **Projects**
 
