@@ -28,7 +28,6 @@ not check.
 
 **Stack**
 
-Python · Pydantic v2 · Anthropic API (Claude) · MCP · PydanticAI · FastAPI · httpx · pytest · ruff · mypy · uv ·
-Logfire / OpenTelemetry · AWS
+Python · Pydantic v2 · MCP · PydanticAI · FastAPI · pytest · AWS
 
 [LinkedIn](https://www.linkedin.com/in/miguel-l%C3%B3pez-ferreiro-630890356/) · [miguellf02@gmail.com](mailto:miguellf02@gmail.com)
