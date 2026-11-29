@@ -1,22 +1,28 @@
 ### Miguel López Ferreiro
-**AI Engineer · BSc Computer Engineering (UPM) · Madrid**
 
-I build AI systems where the model does the reasoning and the code does the maths.
-Day job: modernizing enterprise finance platforms and building AI agents on top of them (Oracle EPM @ Deloitte).
+**AI Engineer · I put AI agents into production for finance · Madrid**
 
-**Currently building**
-- **[training-agent-mcp](https://github.com/Miguellf02/training-agent-mcp)**: a minimal MCP server (2 tools, 1 resource) and two Claude Code subagents that review my training week and plan the next one. Every number is computed in code; the LLM never does arithmetic.
-- **[rag-from-scratch](https://github.com/Miguellf02/rag-from-scratch)**: RAG built by hand in ~100 lines of Python, no frameworks, running fully local on Ollama. The corpus is a Quantum Key Distribution explainer (my thesis field), with test questions designed to make retrieval confuse similar topics.
+BSc Computer Engineering (UPM). Background in enterprise finance systems: consolidation, planning and the data behind them.
+
+**What I build now:** agents for finance workflows where every number is computed in code, every claim links to its
+source, and the system says what it could not check.
+
+**Projects**
+
+- **[agents-with-taste](https://github.com/Miguellf02/agents-with-taste)**: due-diligence agent built at the AI Agents
+  Berlin hackathon. Takes a software vendor's URL and returns a Green / Yellow / Red verdict on the product and the
+  company. Deterministic signals (domain registry, web archive, exploited CVEs, breaches) plus web search; Claude judges
+  but never writes a URL, quotes are verified against their source, and the final label is set in Python. 334 offline
+  tests, local web UI.
+- **[training-agent-mcp](https://github.com/Miguellf02/training-agent-mcp)**: read-only MCP server with two agents
+  (Haiku extracts, Sonnet plans) that review a training week and plan the next one. All arithmetic in code, field-based
+  evals with measured cost, Logfire traces with no content by default, mypy strict.
+- **[rag-from-scratch](https://github.com/Miguellf02/rag-from-scratch)**: RAG in one commented Python file on local
+  Ollama models, numpy retrieval, no framework. Shows where retrieval fails, not only where it works.
 
 **Stack**
-Python · Pydantic v2 · LLM agents & MCP · RAG · AWS · Observability
 
-**How I build**
-Strict types. Clean boundaries. If it isn't observable, it isn't in production.
-
-**Outside the terminal**
-Training for the Madrid Marathon (April 2027), planned by the agent above. Ironman by 2029.
-
-Client work stays classified. Everything else is below.
+Python · Pydantic v2 · Anthropic API (Claude) · MCP · PydanticAI · FastAPI · httpx · pytest · ruff · mypy · uv ·
+Logfire / OpenTelemetry · AWS
 
 [LinkedIn](https://www.linkedin.com/in/miguel-l%C3%B3pez-ferreiro-630890356/) · [miguellf02@gmail.com](mailto:miguellf02@gmail.com)
