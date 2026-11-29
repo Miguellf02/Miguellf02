@@ -1,6 +1,6 @@
 ### Miguel López Ferreiro
 
-**AI Engineer · I put AI agents into production for finance · Madrid**
+**AI Engineer · I build AI agents and MCP servers for finance · Madrid**
 
 **Experience**
 
