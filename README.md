@@ -2,18 +2,18 @@
 
 **AI Engineer · I build AI agents and MCP servers for finance · Madrid**
 
+BSc Computer Engineering (UPM).
+
 **Experience**
 
 - **Now:** building AI agents for finance.
 - **Deloitte:** AI agents and MCP servers for enterprise finance applications.
 - **Accenture:** MLOps on a data and AI platform for a bank.
 
-BSc Computer Engineering (UPM).
-
 **How I build:** every number is computed in code, every claim links to its source, and the system says what it could
 not check.
 
-**Projects**
+**Some cool projects done lately**
 
 - **[agents-with-taste](https://github.com/Miguellf02/agents-with-taste)**: due-diligence agent built at the AI Agents
   Berlin hackathon. Takes a software vendor's URL and returns a Green / Yellow / Red verdict on the product and the
