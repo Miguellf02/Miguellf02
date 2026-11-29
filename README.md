@@ -15,6 +15,11 @@ not check.
 
 **Some cool projects done lately**
 
+- **[morning-signal](https://github.com/Miguellf02/morning-signal)**: daily AI briefing agent. Every morning it picks
+  the one AI story most relevant to a private reader profile and emails it before 08:00, for €0 on GitHub Actions and
+  Claude subscription auth (not the paid API). Collection, dedupe and scheduling are plain Python; Claude only ranks and
+  writes, against a Pydantic v2 schema with one retry, and must pick a URL it was given. Public repo, private profile:
+  the profile is a secret and a PII check runs in CI.
 - **[agents-with-taste](https://github.com/Miguellf02/agents-with-taste)**: due-diligence agent built at the AI Agents
   Berlin hackathon. Takes a software vendor's URL and returns a Green / Yellow / Red verdict on the product and the
   company. Deterministic signals (domain registry, web archive, exploited CVEs, breaches) plus web search; Claude judges
