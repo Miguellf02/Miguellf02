@@ -23,8 +23,8 @@ not check.
 - **[agents-with-taste](https://github.com/Miguellf02/agents-with-taste)**: due-diligence agent built at the AI Agents
   Berlin hackathon. Takes a software vendor's URL and returns a Green / Yellow / Red verdict on the product and the
   company. Deterministic signals (domain registry, web archive, exploited CVEs, breaches) plus web search; Claude judges
-  but never writes a URL, quotes are verified against their source, and the final label is set in Python. 334 offline
-  tests, local web UI.
+  but never writes a URL, quotes are verified against their source, and the final label is set in Python. 333 passing
+  offline tests, local web UI. Built with Pablo Crespo Vallina and Daniel Serrano García.
 - **[training-agent-mcp](https://github.com/Miguellf02/training-agent-mcp)**: read-only MCP server with two agents
   (Haiku extracts, Sonnet plans) that review a training week and plan the next one. All arithmetic in code, field-based
   evals with measured cost, Logfire traces with no content by default, mypy strict.
@@ -35,4 +35,4 @@ not check.
 
 Python · Pydantic v2 · MCP · PydanticAI · FastAPI · pytest · AWS
 
-[LinkedIn](https://www.linkedin.com/in/miguel-l%C3%B3pez-ferreiro-630890356/) · [miguellf02@gmail.com](mailto:miguellf02@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/miguel-lopez-ferreiro/) · [miguellf02@gmail.com](mailto:miguellf02@gmail.com)
