@@ -1,38 +1,23 @@
 ### Miguel López Ferreiro
 
-**AI Engineer · I build AI agents and MCP servers for finance · Madrid**
+AI engineer in Madrid. I build agents and MCP servers, mostly for finance.
 
-BSc Computer Engineering (UPM).
+I let code do the maths and the model do the reading and writing. When something can't be checked, the system has to say so.
 
-**Experience**
+**Start here**
 
-- **Now:** building AI agents for finance.
-- **Deloitte:** AI agents and MCP servers for enterprise finance applications.
-- **Accenture:** MLOps on a data and AI platform for a bank.
+- **[agents-with-taste](https://github.com/Miguellf02/agents-with-taste)** Give it a software vendor's URL and it answers Green, Yellow or Red, with a source for every reason. I built it with Pablo Crespo Vallina and Daniel Serrano García at the AI Agents Berlin hackathon. The version we submitted agreed with the expert on 75% of 40 products. We tuned on those same 40, so expect less on new ones.
+- **[training-agent-mcp](https://github.com/Miguellf02/training-agent-mcp)** Two agents review my running week and plan the next one through a read-only MCP server. The evals caught the planner inventing a distance when the data said 0 km. The README has that story and what each run costs.
 
-**How I build:** every number is computed in code, every claim links to its source, and the system says what it could
-not check.
+**Also**
 
-**Some cool projects done lately**
+- **[kairos](https://github.com/Miguellf02/kairos)** A planner for training, food and habits, in React and FastAPI. A Python engine works out every number, and it still runs with the AI switched off.
+- **[morning-signal](https://github.com/Miguellf02/morning-signal)** Reads the AI news for me and emails one story a day. It has run every morning since 29 November 2026.
+- **[quantum-network-analyzer](https://github.com/Miguellf02/quantum-network-analyzer)** My thesis at UPM (9.4/10): finding anomalies in data from Madrid's quantum network.
+- **[rag-from-scratch](https://github.com/Miguellf02/rag-from-scratch)** RAG in one Python file with no framework, written to see where retrieval goes wrong.
 
-- **[morning-signal](https://github.com/Miguellf02/morning-signal)**: daily AI briefing agent. Every morning it picks
-  the one AI story most relevant to a private reader profile and emails it before 08:00, for €0 on GitHub Actions and
-  Claude subscription auth (not the paid API). Collection, dedupe and scheduling are plain Python; Claude only ranks and
-  writes, against a Pydantic v2 schema with one retry, and must pick a URL it was given. Public repo, private profile:
-  the profile is a secret and a PII check runs in CI.
-- **[agents-with-taste](https://github.com/Miguellf02/agents-with-taste)**: due-diligence agent built at the AI Agents
-  Berlin hackathon. Takes a software vendor's URL and returns a Green / Yellow / Red verdict on the product and the
-  company. Deterministic signals (domain registry, web archive, exploited CVEs, breaches) plus web search; Claude judges
-  but never writes a URL, quotes are verified against their source, and the final label is set in Python. 333 passing
-  offline tests, local web UI. Built with Pablo Crespo Vallina and Daniel Serrano García.
-- **[training-agent-mcp](https://github.com/Miguellf02/training-agent-mcp)**: read-only MCP server with two agents
-  (Haiku extracts, Sonnet plans) that review a training week and plan the next one. All arithmetic in code, field-based
-  evals with measured cost, Logfire traces with no content by default, mypy strict.
-- **[rag-from-scratch](https://github.com/Miguellf02/rag-from-scratch)**: RAG in one commented Python file on local
-  Ollama models, numpy retrieval, no framework. Shows where retrieval fails, not only where it works.
+**Work**
 
-**Stack**
+AI agents for finance, now. Before that, MCP servers and agents on AWS Bedrock at Deloitte, and MLOps for a banking client at Accenture.
 
-Python · Pydantic v2 · MCP · PydanticAI · FastAPI · pytest · AWS
-
-[LinkedIn](https://www.linkedin.com/in/miguel-lopez-ferreiro/) · [miguellf02@gmail.com](mailto:miguellf02@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/miguel-lopez-ferreiro/) and [miguellf02@gmail.com](mailto:miguellf02@gmail.com)
